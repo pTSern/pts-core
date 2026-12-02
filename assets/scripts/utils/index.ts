@@ -15,6 +15,7 @@ import * as pGizmo from "./pGizmo";
 import { EditorGizmo, gizmo } from "./pGizmo";
 import { DEBUG } from "cc/env";
 import { js } from "cc";
+import './pTween'
 
 export {
     pArray,
